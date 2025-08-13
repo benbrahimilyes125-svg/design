@@ -11,7 +11,7 @@ const here_section = () => {
         <img className="bannner" src={bannner} alt="image  of the entate" />
       </div>
       <div className="hero-text">
-        <h1>JAMES WILLIAMS</h1>
+        <h1>JAMES WILLIAMSaa</h1>
         <p>web Designer / Devloper</p>
         <button className="her-btn">Get in touch→</button>
       </div>
