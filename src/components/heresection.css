@@ -1,11 +1,37 @@
-.here_section{
-    position: relative;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    /* overflow: hidden; */
+.here_section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.hore-image{
+.hore-image {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  position: relative;
+}
+.bannner {
+  width: 1270px;
+  height: 19rem;
+  opacity: 0.33;
+  border-radius: 30px 30px 0 0;
+  display: block;
+}
+.banner {
+  filter: brightness(80%);
+  position: absolute;
+  /* top: 0; */
+  bottom: -1px;
+  width: 1000px;
+  height: 380px;
+}
 
+.hero_background-image-wrapper {
+  justify-content: center;
+  align-items: center;
+  height: 17.3rem;
+  display: flex;
+  position: relative;
+  overflow: visible;
+  container-type: inline-size;
 }
